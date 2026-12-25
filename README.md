@@ -59,4 +59,4 @@ python code/check_model.py
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [CITATION.cff](./CITATION.cff).
 
-Hitfactor Labs (2026). *How should you start a YouTube tech video? Openings and views for 1.4 million videos* (Study 009).
+Hitfactor Labs (2026). *How should you start a YouTube tech video? Openings and views for 1.4 million videos* (Study 009). https://doi.org/10.5281/zenodo.25620862

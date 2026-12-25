@@ -8,6 +8,7 @@ authors:
     affiliation: "Hitfactor"
 version: "009-v1.0"
 date-released: "2026-12-24"
+doi: "10.5281/zenodo.25620862"
 license: CC-BY-4.0
 url: "https://hitfactorapp.com/labs/2026-video-openings/"
 repository-code: "https://github.com/HitfactorApp/video-openings-study"

@@ -2,7 +2,7 @@
 
 > **Public copy.** This is the locked plan with internal details cut (file paths, database names, some fetch rules, small private counts, the names of the review tools). Some cuts show the mark `[internal detail removed]`. No hypothesis, model, threshold, or verdict rule was changed. The plan became public after the results; [README.md](./README.md) says what that means.
 
-> Phase 2 deliverable. This file is committed to git before any confirmatory query or model run. The commit timestamp is the proof.
+> Phase 2 deliverable. This file is committed to git before any confirmatory query or model run. That commit is in a private repository, so its date cannot be checked from outside.
 > Deviations go in the Transparent Changes section at the end, with the date and the reason.
 
 **Status:** PRE-REGISTERED (committed 13 December 2026; revised 14 December 2026 after review rounds 1 to 11 and frozen after round 11, before any confirmatory query)

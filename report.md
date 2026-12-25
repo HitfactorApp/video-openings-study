@@ -159,7 +159,7 @@ Before we saw the views of these videos, we predicted that:
 
 ## Credits and disclosures
 
-- **Data:** Hitfactor's corpus of YouTube tech channels and the public view counts that Hitfactor reads. Transcripts are YouTube captions. Aggregate tables are in `aggregates/`. No video-level data is published.
+- **Data:** Hitfactor's corpus of YouTube tech channels and the public view counts that Hitfactor reads. Transcripts are YouTube captions. Aggregate tables are in `aggregates/`. No video-level data is published. The report, the plan, the tables, and the statistics code are public at https://github.com/HitfactorApp/video-openings-study (DOI [10.5281/zenodo.25620862](https://doi.org/10.5281/zenodo.25620862)).
 - **Review:** the plan had 11 review rounds before the views were read. A separate review then checked the results against the locked plan, and we fixed what it found.
 - **Conflict of interest:** Hitfactor makes YouTube videos and writes video openings for tech companies.
 - **Changes after the plan was locked** are listed in the pre-registration under Transparent Changes. None changed a verdict.
