@@ -1,0 +1,29 @@
+{
+  "upload_type": "publication",
+  "publication_type": "report",
+  "title": "Hitfactor Labs Study 009: How should you start a YouTube tech video?",
+  "description": "Observational study of the openings of 1.4 million English YouTube tech videos, with a plan that was locked before the views were read. Twelve common pieces of advice are tested by comparing videos from the same channel. The main results come from a 20% channel holdout (93,316 videos on 5,442 channels). Videos that say a title key word in the first 15 seconds get 8.1% more views (95% CI 5.1% to 11.2%). Greetings show no clear link to views (-0.4%, 95% CI -4.2% to 3.5%). The opening traits explain 0.4% of the difference in views between one channel's videos. The package holds the report, the plan with its change log, the aggregate tables, and the statistics code. The plan was locked in a private repository and became public after the results. Video-level data and the rules that detect each trait are not included. Web version: https://hitfactorapp.com/labs/2026-video-openings/",
+  "version": "1.0",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Heisig, Matt",
+      "affiliation": "Hitfactor (https://hitfactorapp.com)"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://hitfactorapp.com/labs/2026-video-openings/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "keywords": [
+    "YouTube",
+    "video hooks",
+    "video openings",
+    "observational study",
+    "Hitfactor Labs"
+  ]
+}

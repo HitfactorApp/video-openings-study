@@ -1,0 +1,5 @@
+trait,sample,channels,avg_pct,lasting_sd_log,sd_lo,sd_hi,middle80_lo_pct,middle80_hi_pct,share_of_channels_with_a_gain
+Opening matches the title (per 1 SD),non-holdout,15783,7.3,0.129,0.115,0.142,-9.0,26.6,0.71
+Opening says a title key word,non-holdout,14472,7.7,0.196,0.151,0.238,-16.2,38.4,0.65
+Opening matches the title (per 1 SD),holdout,3902,7.4,0.116,0.072,0.148,-7.4,24.6,0.73
+Opening says a title key word,holdout,3602,8.1,0.193,0.093,0.256,-15.6,38.4,0.66

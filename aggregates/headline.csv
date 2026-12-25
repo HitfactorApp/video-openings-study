@@ -1,0 +1,13 @@
+test,trait,pct,ci95_lo,ci95_hi,q,mde_pct,verdict,published,labels,cohort_b_pct,cohort_b_ci95_lo,cohort_b_ci95_hi
+H1,Opening matches the title (per 1 SD),7.4,5.5,9.3,0.0,2.6,Confirmed,True,sensitive to transcript selection; sensitive to R-large,2.7,0.2,5.2
+H2a,Opening says a title key word,8.1,5.1,11.2,0.0,4.1,Confirmed,True,sensitive to transcript selection; sensitive to R-large,2.4,-2.2,7.2
+H2b,Opening repeats over half the title,4.6,0.9,8.4,0.576,5.3,Inconclusive,False,not confirmed in R-floor; not confirmed in R-cover; not confirmed in R-three; not confirmed in R-trend; not confirmed in R-top; not confirmed in R-topic; not confirmed in R-paid; not confirmed in R-large,4.0,-0.5,8.6
+H3,Greeting in the first 25 words,-0.4,-4.2,3.5,0.824,5.7,Not supported,False,sensitive to transcript selection; not confirmed in R-three; not confirmed in R-trend; underpowered,2.1,-6.5,11.5
+H4,First-hand proof in the first 60 s,3.1,-0.8,7.2,0.245,5.8,Not supported,False,not confirmed in R-large; underpowered,4.1,-4.9,14.0
+H5a,"Solo creator says ""we"" a lot",-7.1,-9.9,-4.2,0.0,4.5,"Confirmed, not replicated",True,,1.4,-4.8,8.0
+H5b,Company voice,2.8,-5.9,12.4,0.646,13.6,Not supported,False,not confirmed in R-three; not confirmed in R-trend; not confirmed in R-topic; not confirmed in R-paid; not confirmed in R-large; not confirmed in R-title; underpowered,-4.8,-18.6,11.3
+H6,"""You"" in the first 30 s (per 1 SD)",3.6,2.3,5.0,0.068,1.8,Inconclusive,False,not confirmed in R-cover; not confirmed in R-paid,2.0,-0.3,4.3
+H7a,Speech starts after 3 s,-5.6,-11.2,0.3,0.151,9.1,Not supported,False,underpowered,12.4,-3.2,30.5
+H7b,Speech starts after 5 s,-4.3,-11.0,2.9,0.41,11.0,Not supported,False,underpowered,5.6,-8.3,21.5
+H7c-slow,Pace under 135 words a minute,-1.3,-4.4,1.9,0.576,4.7,Not supported,False,sensitive to R-large; not confirmed in R-floor; not confirmed in R-trend; not confirmed in R-date,4.0,-0.7,8.9
+H7c-fast,Pace over 195 words a minute,-0.6,-4.9,4.0,0.824,6.6,Not supported,False,not confirmed in R-floor; not confirmed in R-trend; not confirmed in R-top; not confirmed in R-topic; not confirmed in R-date; not confirmed in R-large; underpowered,8.8,-2.1,21.0

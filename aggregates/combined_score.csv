@@ -1,0 +1,4 @@
+metric,value
+within_r2,0.0044
+pairwise_accuracy_joint,0.5228
+pairwise_accuracy_cos_title_h15,0.5262

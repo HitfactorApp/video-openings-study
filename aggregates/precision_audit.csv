@@ -1,0 +1,14 @@
+round,pattern,drawn_by,n,tp,precision,ci_lo,ci_hi,frozen_version,frozen_key,frozen_tp_kept,frozen_tp_lost,frozen_fp_kept,frozen_fp_dropped,frozen_precision,frozen_ci_lo,frozen_ci_hi
+r1,greeting,v1,150,144,0.96,0.9155,0.9815,v4,greeting,144,0,5,1,0.9664,0.9239,0.9856
+r1,meta_opener,v1,150,150,1.0,0.975,1.0,v4,meta_opener,150,0,0,0,1.0,0.975,1.0
+r1,concrete_number,v1,150,79,0.5267,0.4471,0.6049,v4,concrete_number,79,0,5,66,0.9405,0.8681,0.9743
+r1,earned_proof,v1,150,130,0.8667,0.803,0.912,v4,earned_proof,129,1,3,17,0.9773,0.9353,0.9922
+r1,corporate_we,v1,150,39,0.26,0.1964,0.3356,v4,org_voice,24,15,3,108,0.8889,0.7194,0.9615
+r1,you_token,v1,150,137,0.9133,0.8574,0.9487,,,,,,,,,
+r2,concrete_number,v2,150,131,0.8733,0.8106,0.9174,v4,concrete_number,131,0,14,5,0.9034,0.8445,0.9416
+r2,earned_proof,v2,150,144,0.96,0.9155,0.9815,v4,earned_proof,144,0,6,0,0.96,0.9155,0.9815
+r2,org_voice,v2,115,73,0.6348,0.5437,0.7171,v4,org_voice,68,5,3,39,0.9577,0.883,0.9855
+r3,concrete_number,v3,150,139,0.9267,0.8735,0.9586,v4,concrete_number,139,0,11,0,0.9267,0.8735,0.9586
+r3,org_voice,v3,150,127,0.8467,0.7804,0.8956,v4,org_voice,127,0,9,14,0.9338,0.879,0.9648
+r3,greeting,v3,150,150,1.0,0.975,1.0,v4,greeting,150,0,0,0,1.0,0.975,1.0
+r4,org_voice,v4,129,110,0.8527,0.7814,0.9036,v4,org_voice,110,0,19,0,0.8527,0.7814,0.9036

@@ -1,0 +1,118 @@
+trait,sample,channels,adjusted_for,pct_per_sd,ci95_lo,ci95_hi
+Opening matches the title (per 1 SD),all,5178,views before 2026,-5.0,-7.9,-1.9
+Opening matches the title (per 1 SD),all,5178,+ topic and country,0.7,-2.5,4.1
+Opening matches the title (per 1 SD),all,5178,+ views January to April,-3.3,-6.0,-0.4
+Opening matches the title (per 1 SD),non-holdout,4174,views before 2026,-4.3,-7.7,-0.8
+Opening matches the title (per 1 SD),non-holdout,4174,+ topic and country,1.6,-2.1,5.4
+Opening matches the title (per 1 SD),non-holdout,4174,+ views January to April,-2.7,-5.9,0.6
+Opening matches the title (per 1 SD),holdout,1004,views before 2026,-7.7,-13.3,-1.7
+Opening matches the title (per 1 SD),holdout,1004,+ topic and country,-3.2,-9.7,3.7
+Opening matches the title (per 1 SD),holdout,1004,+ views January to April,-5.6,-11.2,0.4
+Opening says a title key word,all,5244,views before 2026,-4.4,-7.4,-1.3
+Opening says a title key word,all,5244,+ topic and country,0.3,-2.8,3.6
+Opening says a title key word,all,5244,+ views January to April,-2.0,-4.7,0.8
+Opening says a title key word,non-holdout,4227,views before 2026,-3.7,-7.1,-0.2
+Opening says a title key word,non-holdout,4227,+ topic and country,1.1,-2.4,4.8
+Opening says a title key word,non-holdout,4227,+ views January to April,-1.3,-4.4,1.9
+Opening says a title key word,holdout,1017,views before 2026,-7.5,-13.4,-1.2
+Opening says a title key word,holdout,1017,+ topic and country,-3.1,-9.6,3.9
+Opening says a title key word,holdout,1017,+ views January to April,-4.7,-10.2,1.1
+Opening repeats over half the title,all,5244,views before 2026,-5.0,-7.8,-2.2
+Opening repeats over half the title,all,5244,+ topic and country,1.2,-1.9,4.4
+Opening repeats over half the title,all,5244,+ views January to April,-1.3,-4.0,1.4
+Opening repeats over half the title,non-holdout,4227,views before 2026,-5.6,-8.8,-2.4
+Opening repeats over half the title,non-holdout,4227,+ topic and country,1.2,-2.3,4.9
+Opening repeats over half the title,non-holdout,4227,+ views January to April,-1.1,-4.1,2.0
+Opening repeats over half the title,holdout,1017,views before 2026,-2.5,-8.1,3.4
+Opening repeats over half the title,holdout,1017,+ topic and country,1.2,-5.2,8.0
+Opening repeats over half the title,holdout,1017,+ views January to April,-2.8,-8.1,2.9
+Greeting in the first 25 words,all,4902,views before 2026,-11.3,-14.1,-8.4
+Greeting in the first 25 words,all,4902,+ topic and country,-3.5,-6.5,-0.3
+Greeting in the first 25 words,all,4902,+ views January to April,-0.6,-3.4,2.3
+Greeting in the first 25 words,non-holdout,3950,views before 2026,-11.3,-14.4,-8.0
+Greeting in the first 25 words,non-holdout,3950,+ topic and country,-3.1,-6.6,0.5
+Greeting in the first 25 words,non-holdout,3950,+ views January to April,-0.1,-3.2,3.2
+Greeting in the first 25 words,holdout,952,views before 2026,-11.6,-17.6,-5.1
+Greeting in the first 25 words,holdout,952,+ topic and country,-5.0,-11.6,2.1
+Greeting in the first 25 words,holdout,952,+ views January to April,-3.2,-9.3,3.4
+First-hand proof in the first 60 s,all,5244,views before 2026,13.8,9.8,17.9
+First-hand proof in the first 60 s,all,5244,+ topic and country,5.0,1.3,9.0
+First-hand proof in the first 60 s,all,5244,+ views January to April,2.8,-0.3,6.0
+First-hand proof in the first 60 s,non-holdout,4227,views before 2026,13.3,8.9,17.9
+First-hand proof in the first 60 s,non-holdout,4227,+ topic and country,4.8,0.6,9.2
+First-hand proof in the first 60 s,non-holdout,4227,+ views January to April,2.9,-0.5,6.5
+First-hand proof in the first 60 s,holdout,1017,views before 2026,15.9,6.9,25.7
+First-hand proof in the first 60 s,holdout,1017,+ topic and country,5.5,-2.9,14.6
+First-hand proof in the first 60 s,holdout,1017,+ views January to April,2.4,-5.1,10.4
+"Solo creator says ""we"" a lot",all,4902,views before 2026,-11.7,-14.3,-9.0
+"Solo creator says ""we"" a lot",all,4902,+ topic and country,-3.8,-6.8,-0.7
+"Solo creator says ""we"" a lot",all,4902,+ views January to April,-1.5,-4.3,1.3
+"Solo creator says ""we"" a lot",non-holdout,3950,views before 2026,-11.5,-14.5,-8.4
+"Solo creator says ""we"" a lot",non-holdout,3950,+ topic and country,-3.5,-6.9,0.0
+"Solo creator says ""we"" a lot",non-holdout,3950,+ views January to April,-1.7,-4.8,1.6
+"Solo creator says ""we"" a lot",holdout,952,views before 2026,-12.6,-17.9,-7.0
+"Solo creator says ""we"" a lot",holdout,952,+ topic and country,-4.4,-10.5,2.2
+"Solo creator says ""we"" a lot",holdout,952,+ views January to April,-1.5,-6.8,4.2
+Company voice,all,4902,views before 2026,-2.1,-5.3,1.2
+Company voice,all,4902,+ topic and country,-1.1,-4.6,2.4
+Company voice,all,4902,+ views January to April,-1.5,-4.4,1.4
+Company voice,non-holdout,3950,views before 2026,-2.2,-5.9,1.6
+Company voice,non-holdout,3950,+ topic and country,-1.0,-5.0,3.2
+Company voice,non-holdout,3950,+ views January to April,-1.7,-5.1,1.7
+Company voice,holdout,952,views before 2026,-1.6,-7.3,4.4
+Company voice,holdout,952,+ topic and country,-0.8,-6.7,5.4
+Company voice,holdout,952,+ views January to April,0.2,-4.9,5.6
+"""You"" in the first 30 s (per 1 SD)",all,5244,views before 2026,2.4,-0.7,5.6
+"""You"" in the first 30 s (per 1 SD)",all,5244,+ topic and country,-0.7,-4.0,2.6
+"""You"" in the first 30 s (per 1 SD)",all,5244,+ views January to April,-0.5,-3.3,2.3
+"""You"" in the first 30 s (per 1 SD)",non-holdout,4227,views before 2026,2.2,-1.2,5.8
+"""You"" in the first 30 s (per 1 SD)",non-holdout,4227,+ topic and country,-1.0,-4.7,2.8
+"""You"" in the first 30 s (per 1 SD)",non-holdout,4227,+ views January to April,-0.9,-4.0,2.4
+"""You"" in the first 30 s (per 1 SD)",holdout,1017,views before 2026,3.0,-3.7,10.2
+"""You"" in the first 30 s (per 1 SD)",holdout,1017,+ topic and country,0.3,-6.9,8.0
+"""You"" in the first 30 s (per 1 SD)",holdout,1017,+ views January to April,0.7,-5.2,6.9
+Speech starts after 3 s,all,4902,views before 2026,-7.0,-9.8,-4.2
+Speech starts after 3 s,all,4902,+ topic and country,-3.5,-6.3,-0.6
+Speech starts after 3 s,all,4902,+ views January to April,-1.7,-4.3,1.0
+Speech starts after 3 s,non-holdout,3950,views before 2026,-7.0,-10.1,-3.8
+Speech starts after 3 s,non-holdout,3950,+ topic and country,-3.9,-7.1,-0.6
+Speech starts after 3 s,non-holdout,3950,+ views January to April,-2.0,-5.0,1.1
+Speech starts after 3 s,holdout,952,views before 2026,-7.0,-12.4,-1.2
+Speech starts after 3 s,holdout,952,+ topic and country,-3.5,-9.4,2.7
+Speech starts after 3 s,holdout,952,+ views January to April,-1.3,-6.5,4.3
+Speech starts after 5 s,all,4902,views before 2026,-6.0,-8.7,-3.3
+Speech starts after 5 s,all,4902,+ topic and country,-2.9,-5.6,-0.0
+Speech starts after 5 s,all,4902,+ views January to April,-1.6,-4.3,1.1
+Speech starts after 5 s,non-holdout,3950,views before 2026,-6.5,-9.6,-3.4
+Speech starts after 5 s,non-holdout,3950,+ topic and country,-3.6,-6.7,-0.3
+Speech starts after 5 s,non-holdout,3950,+ views January to April,-2.0,-5.0,1.2
+Speech starts after 5 s,holdout,952,views before 2026,-3.9,-9.2,1.8
+Speech starts after 5 s,holdout,952,+ topic and country,-1.6,-7.2,4.4
+Speech starts after 5 s,holdout,952,+ views January to April,-1.1,-6.0,4.0
+Pace under 135 words a minute,all,4902,views before 2026,-13.0,-15.7,-10.2
+Pace under 135 words a minute,all,4902,+ topic and country,-8.5,-11.4,-5.6
+Pace under 135 words a minute,all,4902,+ views January to April,-4.2,-6.9,-1.4
+Pace under 135 words a minute,non-holdout,3950,views before 2026,-13.5,-16.4,-10.4
+Pace under 135 words a minute,non-holdout,3950,+ topic and country,-9.4,-12.5,-6.2
+Pace under 135 words a minute,non-holdout,3950,+ views January to April,-5.2,-8.2,-2.2
+Pace under 135 words a minute,holdout,952,views before 2026,-11.1,-17.2,-4.5
+Pace under 135 words a minute,holdout,952,+ topic and country,-4.3,-11.2,3.2
+Pace under 135 words a minute,holdout,952,+ views January to April,-0.2,-6.5,6.6
+Pace over 195 words a minute,all,4902,views before 2026,13.2,9.2,17.4
+Pace over 195 words a minute,all,4902,+ topic and country,8.3,4.4,12.3
+Pace over 195 words a minute,all,4902,+ views January to April,4.3,1.2,7.6
+Pace over 195 words a minute,non-holdout,3950,views before 2026,12.3,7.9,16.9
+Pace over 195 words a minute,non-holdout,3950,+ topic and country,7.6,3.3,12.0
+Pace over 195 words a minute,non-holdout,3950,+ views January to April,3.5,0.2,7.0
+Pace over 195 words a minute,holdout,952,views before 2026,17.4,8.1,27.5
+Pace over 195 words a minute,holdout,952,+ topic and country,10.9,1.6,21.1
+Pace over 195 words a minute,holdout,952,+ views January to April,7.4,-0.6,16.1
+Words a minute,all,4881,views before 2026,11.0,-0.8,24.2
+Words a minute,all,4881,+ topic and country,6.8,-0.9,15.1
+Words a minute,all,4881,+ views January to April,3.6,0.0,7.3
+Words a minute,non-holdout,3933,views before 2026,17.2,12.9,21.7
+Words a minute,non-holdout,3933,+ topic and country,11.9,7.7,16.2
+Words a minute,non-holdout,3933,+ views January to April,5.6,2.2,9.1
+Words a minute,holdout,948,views before 2026,5.4,-4.9,16.9
+Words a minute,holdout,948,+ topic and country,3.0,-2.4,8.8
+Words a minute,holdout,948,+ views January to April,3.1,-0.0,6.2

@@ -1,0 +1,14 @@
+trait,videos,share
+title key word in the first 15 s,all,0.787
+over half the title in the first 15 s,all,0.233
+greeting,all,0.355
+earned_proof,all,0.062
+org_voice,all,0.027
+plural_we_rate,all,0.149
+you_your,all,0.694
+meta_opener,all,0.18
+concrete_number,all,0.125
+speech starts after 3 s,solo,0.143
+speech starts after 5 s,solo,0.092
+pace under 135 wpm,solo,0.318
+pace over 195 wpm,solo,0.081

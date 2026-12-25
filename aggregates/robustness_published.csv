@@ -1,0 +1,73 @@
+test,check,result,pct,ci95_lo,ci95_hi
+H1,R-paid,pass,7.3,5.4,9.3
+H1,R-large,shifted,5.5,2.5,8.5
+H1,R-floor,shifted,4.6,2.6,6.6
+H1,R-cover,pass,7.0,4.9,9.1
+H1,R-trend,pass,7.2,5.5,8.9
+H1,R-top,pass,7.3,5.8,8.8
+H1,R-topic,pass,5.7,3.8,7.6
+H1,R-date,pass,8.5,6.2,10.8
+H1,R-three OLS,,7.4,5.5,9.3
+H1,R-three Huber,,7.0,5.1,8.8
+H1,R-three winsorized,,7.2,5.4,9.1
+H2a,R-paid,pass,7.7,4.7,10.9
+H2a,R-large,shifted,3.6,-1.7,9.3
+H2a,R-floor,shifted,4.0,-0.2,8.4
+H2a,R-cover,pass,7.6,4.4,11.0
+H2a,R-trend,pass,7.6,4.9,10.4
+H2a,R-top,pass,8.7,5.8,11.7
+H2a,R-topic,pass,6.0,3.1,8.9
+H2a,R-date,pass,7.9,4.4,11.5
+H2a,R-three OLS,,8.1,5.1,11.2
+H2a,R-three Huber,,7.4,4.4,10.4
+H2a,R-three winsorized,,7.9,4.9,11.0
+H5a,R-paid,pass,-7.1,-9.9,-4.2
+H5a,R-large,pass,-6.0,-11.2,-0.5
+H5a,R-floor,pass,-6.3,-10.7,-1.7
+H5a,R-cover,pass,-7.8,-10.7,-4.8
+H5a,R-trend,pass,-6.2,-8.9,-3.3
+H5a,R-top,pass,-7.8,-10.7,-4.7
+H5a,R-topic,pass,-7.2,-9.9,-4.4
+H5a,R-date,pass,-5.6,-8.9,-2.1
+H5a,R-three OLS,,-7.1,-9.9,-4.2
+H5a,R-three Huber,,-6.9,-9.5,-4.1
+H5a,R-three winsorized,,-7.1,-9.9,-4.2
+H1,R-expansion,pass,7.5,5.5,9.5
+H1,MIN_AGE_DAYS 90,pass,6.9,4.8,9.0
+H1,trait alone,pass,7.4,5.5,9.4
+H1,R-long,shifted,5.0,2.9,7.2
+H1,channel tier 1,,9.9,2.0,18.4
+H1,channel tier 2,,11.2,7.4,15.2
+H1,channel tier 3,,8.4,5.7,11.3
+H1,channel tier 4,,6.8,4.5,9.2
+H1,audience size 1,,5.8,2.3,9.5
+H1,audience size 2,,10.3,6.4,14.3
+H1,audience size 3,,8.4,5.1,11.7
+H1,audience size 4,,5.5,2.5,8.5
+H2a,R-expansion,pass,7.9,4.9,11.1
+H2a,MIN_AGE_DAYS 90,pass,8.3,4.8,11.9
+H2a,trait alone,pass,9.2,6.0,12.4
+H2a,R-long,pass,9.8,5.3,14.5
+H2a,channel tier 1,,7.3,-11.2,29.6
+H2a,channel tier 2,,22.7,13.5,32.6
+H2a,channel tier 3,,16.1,10.2,22.3
+H2a,channel tier 4,,5.3,1.8,8.9
+H2a,audience size 1,,7.6,1.5,14.1
+H2a,audience size 2,,10.2,4.9,15.8
+H2a,audience size 3,,13.0,7.3,19.0
+H2a,audience size 4,,3.6,-1.7,9.3
+H5a,R-expansion,pass,-7.1,-9.9,-4.1
+H5a,MIN_AGE_DAYS 90,pass,-6.8,-10.2,-3.3
+H5a,trait alone,pass,-8.4,-11.2,-5.6
+H5a,R-long,shifted,-4.0,-9.1,1.3
+H5a,title-only stratum,pass,-7.2,-10.0,-4.4
+H5a,label classified,pass,-6.7,-11.0,-2.2
+H5a,label default,pass,-6.9,-10.5,-3.2
+H5a,channel tier 1,,-21.1,-35.5,-3.3
+H5a,channel tier 2,,-9.7,-17.0,-1.8
+H5a,channel tier 3,,-8.9,-14.3,-3.2
+H5a,channel tier 4,,-6.3,-9.8,-2.8
+H5a,audience size 1,,-3.7,-9.2,2.2
+H5a,audience size 2,,-7.6,-12.7,-2.1
+H5a,audience size 3,,-9.5,-14.9,-3.8
+H5a,audience size 4,,-6.0,-11.2,-0.5

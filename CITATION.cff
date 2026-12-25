@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you cite this study, please use the metadata below."
+type: dataset
+title: "Hitfactor Labs Study 009: How should you start a YouTube tech video? Openings and views for 1.4 million videos"
+authors:
+  - family-names: Heisig
+    given-names: Matt
+    affiliation: "Hitfactor"
+version: "009-v1.0"
+date-released: "2026-12-24"
+license: CC-BY-4.0
+url: "https://hitfactorapp.com/labs/2026-video-openings/"
+repository-code: "https://github.com/HitfactorApp/video-openings-study"
+keywords:
+  - youtube
+  - youtube-analytics
+  - video-hooks
+  - data-science
+  - open-science
+  - hitfactor-labs
